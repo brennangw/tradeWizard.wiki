@@ -9,10 +9,11 @@ This represents the action of connecting to the exchange to query data and recor
 
 ### -Responsibilities
 Connect/Send to exchange
+
 Records message to and from exchange 
 
 ### -Collaborators
--Parent Trade
+Parent Trade
 
 
 ## Parent Trade: 
@@ -20,13 +21,15 @@ This represents the action of creating the child trades for the parent trade. Th
 
 ###-Responsibilities 
 Creates child trades and send them to the exchange
+
 Stop sending child trades after a preset time
+
 Stop sending trades if specially requested by the trader
 
 ###-Collaborators
+Child Trades
 
--Child Trades
--Trader Account
+Trader Account
 
 
 ##Trader Account:
@@ -35,12 +38,17 @@ This represents the trader account. The responsibilities include creating the pa
 
 ###-Responsibilities 
 Creates parent trade
+
 Access a nice data set based on the account’s trading
+
 Change user account information (Name, Email, User Name)
+
 Start a parent trade
+
 Stop a parent trade from running
 
 ###-Collaborators
--Child Trades
--Parent Trade
+Child Trades
+
+Parent Trade
 
