@@ -21,7 +21,7 @@ Time
 Side
 
 Quantity
-------------------
+_________________
 Send to Exchange
 
 ##Parent Trade: 
@@ -44,7 +44,7 @@ Interval Length
 Number of Intervals
 
 Child Trades
------------------------
+____________________
 Start Sending Child Trades
 
 Stop Sending Child Trades
@@ -63,7 +63,7 @@ Username
 Parent Trades
 
 isActive
--------------------
+____________________
 Change Name
 
 Change Email
