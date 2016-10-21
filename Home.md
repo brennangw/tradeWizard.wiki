@@ -12,7 +12,7 @@ Connect/Send to exchange
 Records message to and from exchange 
 
 ### -Collaborators
-Parent Trade
+-Parent Trade
 
 
 ## Parent Trade: 
@@ -25,8 +25,8 @@ Stop sending trades if specially requested by the trader
 
 ###-Collaborators
 
-Child Trades
-Trader Account
+-Child Trades
+-Trader Account
 
 
 ##Trader Account:
@@ -41,6 +41,6 @@ Start a parent trade
 Stop a parent trade from running
 
 ###-Collaborators
-Child Trades
-Parent Trade
+-Child Trades
+-Parent Trade
 
