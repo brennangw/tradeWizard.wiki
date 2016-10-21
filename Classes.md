@@ -77,3 +77,7 @@ Create Parent Trade
 Start a Parent Trade
 
 Get data
+
+
+Here is how the classes relate:
+![Relational Diagram](https://docs.google.com/drawings/d/1fNbWIymJhu5P5YkZP7_WQRVeOnQuK7Qham9wDdtL1CQ/pub?w=502&amp;h=844)
